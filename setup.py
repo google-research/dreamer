@@ -33,7 +33,7 @@ setuptools.setup(
         'ruamel.yaml',
         'scikit-image',
         'scipy',
-        'tensorflow-gpu==1.13.1',
+        'tensorflow-gpu==1.15.2',
         'tensorflow_probability==0.6.0',
     ],
     packages=setuptools.find_packages(),
